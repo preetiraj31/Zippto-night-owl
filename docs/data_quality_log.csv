@@ -1,0 +1,7 @@
+issue,rows_affected,fix,rows_before,rows_after
+Messy city spellings,102359,Mapped to 4 cities,340249,340249
+UTC timestamps,102224,Added 5h30m,340249,340249
+Duplicate rows,3702,Kept one copy,340249,336547
+Test orders,900,Removed,336547,335647
+Cancelled orders,8661,Excluded,335647,326986
+Refunds as negative rows,10005,"Separate table, -R removed",326986,316981

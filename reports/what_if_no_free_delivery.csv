@@ -1,0 +1,17 @@
+city,store_id,actual,no_free_delivery
+Bengaluru,SBEN00,-5953.0,17888.0
+Bengaluru,SBEN01,637.0,22540.0
+Bengaluru,SBEN02,-6856.0,15051.0
+Bengaluru,SBEN03,-5644.0,17107.0
+Gurugram,SGUR00,-67417.0,-59348.0
+Gurugram,SGUR01,-67437.0,-54176.0
+Gurugram,SGUR02,-64235.0,-51984.0
+Gurugram,SGUR03,-66292.0,-56982.0
+Hyderabad,SHYD00,-67813.0,-50406.0
+Hyderabad,SHYD01,-66070.0,-52956.0
+Hyderabad,SHYD02,-67021.0,-54600.0
+Hyderabad,SHYD03,-62992.0,-51318.0
+Mumbai,SMUM00,-21833.0,-5027.0
+Mumbai,SMUM01,-21990.0,-3088.0
+Mumbai,SMUM02,-14538.0,981.0
+Mumbai,SMUM03,-26061.0,-1946.0
