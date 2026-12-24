@@ -1,5 +1,4 @@
 data/raw/
 data/processed/
-dashboard/data.csv.gz
 __pycache__/
 *.pyc

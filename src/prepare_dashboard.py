@@ -25,6 +25,10 @@ o.loc[night, "store_cost"] = 2300 / size
 o["margin"] = (0.22 * (o["gmv"] - o["discount"]) + o["delivery_fee"]
                - o["hour"].map(rider) - 7 - o["store_cost"]).round(4)
 
+# Hide real IDs before making the file public
+o["customer_id"] = pd.factorize(o["customer_id"])[0]
+o["order_id"] = range(len(o))
+
 keep = ["order_id", "customer_id", "city", "store_id", "week", "date", "hour",
         "hour_band", "group", "gmv", "on_time", "margin"]
 (ROOT / "dashboard").mkdir(exist_ok=True)
